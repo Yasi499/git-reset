@@ -1,116 +1,40 @@
-// <weight>: Use a value from 100 to 800
-// <uniquifier>: Use a unique and descriptive class name
-.sora-<uniquifier> {
-    font-family: "Sora", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: <weight>;
-    font-style: normal;
-}
+# Doctor — Medical Landing Page
 
-.poppins-thin {
-font-family: "Poppins", sans-serif;
-font-weight: 100;
-font-style: normal;
-}
+A static landing page for a medical practice (**Dr. Matthew Anderson**), built with HTML and CSS.
 
-.poppins-extralight {
-font-family: "Poppins", sans-serif;
-font-weight: 200;
-font-style: normal;
-}
+## Features
 
-.poppins-light {
-font-family: "Poppins", sans-serif;
-font-weight: 300;
-font-style: normal;
-}
+- Header with gradient logo, navigation links, and **Book Now** call-to-action button
+- Hero section with doctor intro, circular gradient backdrop, and orbiting plus icons animation
+- Info cards highlighting key benefits (*24 hour service*, *8 years of experience*, *High quality care*)
 
-.poppins-regular {
-font-family: "Poppins", sans-serif;
-font-weight: 400;
-font-style: normal;
-}
+## Project Structure
 
-.poppins-medium {
-font-family: "Poppins", sans-serif;
-font-weight: 500;
-font-style: normal;
-}
+```text
+├── index.html
+├── readme.md
+└── static/
+    ├── images/
+    │   ├── check-circle.svg
+    │   ├── clock.svg
+    │   ├── doctors.png
+    │   ├── flaticon.ico
+    │   ├── logo.svg
+    │   ├── medical.svg
+    │   ├── message-circle.svg
+    │   ├── plus-big.png
+    │   ├── plus-middle.png
+    │   └── plus-small.png
+    └── styles/
+        ├── reset.css
+        └── styles.css
+```
 
-.poppins-semibold {
-font-family: "Poppins", sans-serif;
-font-weight: 600;
-font-style: normal;
-}
+## Getting Started
 
-.poppins-bold {
-font-family: "Poppins", sans-serif;
-font-weight: 700;
-font-style: normal;
-}
+Open `index.html` directly in a browser or serve the directory with any static server (e.g. VS Code Live Server).
 
-.poppins-extrabold {
-font-family: "Poppins", sans-serif;
-font-weight: 800;
-font-style: normal;
-}
+## Fonts
 
-.poppins-black {
-font-family: "Poppins", sans-serif;
-font-weight: 900;
-font-style: normal;
-}
-
-.poppins-thin-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 100;
-font-style: italic;
-}
-
-.poppins-extralight-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 200;
-font-style: italic;
-}
-
-.poppins-light-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 300;
-font-style: italic;
-}
-
-.poppins-regular-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 400;
-font-style: italic;
-}
-
-.poppins-medium-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 500;
-font-style: italic;
-}
-
-.poppins-semibold-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 600;
-font-style: italic;
-}
-
-.poppins-bold-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 700;
-font-style: italic;
-}
-
-.poppins-extrabold-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 800;
-font-style: italic;
-}
-
-.poppins-black-italic {
-font-family: "Poppins", sans-serif;
-font-weight: 900;
-font-style: italic;
-}
+- [Sora](https://fonts.google.com/specimen/Sora) — body text
+- [Poppins](https://fonts.google.com/specimen/Poppins) — headings
